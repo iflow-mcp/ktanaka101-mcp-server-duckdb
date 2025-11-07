@@ -1,5 +1,5 @@
 [project]
-name = "mcp-server-duckdb"
+name = "iflow-mcp_mcp-server-duckdb"
 version = "1.1.0"
 description = "A DuckDB MCP server"
 readme = "README.md"
@@ -28,6 +28,9 @@ email = "kentanaka101@gmail.com"
 [build-system]
 requires = ["hatchling"]
 build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/mcp_server_duckdb"]
 
 [project.scripts]
 mcp-server-duckdb = "mcp_server_duckdb:main"
